@@ -1,6 +1,10 @@
 {
   "compilerOptions": {
     "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "#q-app": ["node_modules/@quasar/app-vite/types/index.d.ts"]
+    },
     "target": "esnext",
     "module": "esnext",
     "moduleResolution": "bundler",

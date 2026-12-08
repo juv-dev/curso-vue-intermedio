@@ -14,10 +14,10 @@
     "types": ["vitest/globals", "vite/client"],
     "baseUrl": ".",
     "paths": {
-      "@/*": ["vue-ts-pokemon/src/*", "vue-ts-pinia-intro/src/*"],
+      "@/*": ["vue-ts-pokemon/src/*", "vue-ts-pinia-intro/src/*", "vue-ts-issues-app/src/*"],
       "@mocks/*": ["test/__mocks__/*"],
       "quasar": ["vue-ts-issues-app/node_modules/quasar/dist/types/index.d.ts"],
-      "quasar/wrappers": ["vue-ts-issues-app/node_modules/@quasar/app-vite/types/configuration/index.d.ts"],
+      "#q-app": ["vue-ts-issues-app/node_modules/@quasar/app-vite/types/index.d.ts"],
       "src/*": ["vue-ts-issues-app/src/*"],
       "components/*": ["vue-ts-issues-app/src/components/*"],
       "layouts/*": ["vue-ts-issues-app/src/layouts/*"],

@@ -50,8 +50,10 @@ export default defineConfig({
         ...common,
         resolve: {
           alias: [
+            { find: /^@\//, replacement: `${issuesApp}/src/` },
             { find: /^src\//, replacement: `${issuesApp}/src/` },
             { find: /^(components|layouts|pages|boot|stores)\//, replacement: `${issuesApp}/src/$1/` },
+            { find: /^#q-app$/, replacement: `${issuesApp}/node_modules/@quasar/app-vite/exports/wrappers.js` },
             ownPackage('@tanstack/vue-query'),
             { find: /^quasar$/, replacement: `${issuesApp}/node_modules/quasar/dist/quasar.client.js` },
             ownPackage('quasar'),
