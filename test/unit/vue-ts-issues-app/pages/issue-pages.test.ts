@@ -10,7 +10,7 @@ import { createTestQueryClient, queryPlugin } from '@mocks/query';
 import { quasarGlobal } from '@mocks/quasar';
 
 vi.mock('src/api/githubApi', async () => (await import('@mocks/github-api')).githubApiMock());
-vi.mock('md-editor-v3', () => ({ default: { render: () => null } }));
+vi.mock('md-editor-v3', () => ({ MdEditor: { render: () => null } }));
 
 const api = vi.mocked(githubApi);
 

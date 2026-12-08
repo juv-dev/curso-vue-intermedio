@@ -19,7 +19,7 @@ vi.mock('src/api/githubApi', async () => (await import('@mocks/github-api')).git
 vi.mock('md-editor-v3', async () => {
   const { defineComponent, h } = await import('vue');
   return {
-    default: defineComponent({
+    MdEditor: defineComponent({
       props: { modelValue: { type: String, default: '' } },
       emits: ['update:modelValue'],
       setup: (props, { emit }) => () =>
