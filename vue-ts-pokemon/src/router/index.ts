@@ -29,10 +29,7 @@ const router = createRouter({
 		{
 			path: '/:pathMatch(.*)*',
 			// redirect: () => ({ name: 'home' }),
-			redirect: () => {
-				console.log('ruta no existe');
-				return { name: 'home' };
-			},
+			redirect: () => ({ name: 'home' }),
 		}
 	]
 })

@@ -37,8 +37,8 @@ export const timeSince = ( date: string ) => {
       : Math.floor(interval) + ' minutes';
   }
 
-  return Math.floor(interval) === 1
-      ? Math.floor(interval) + ' second'
-      : Math.floor(interval) + ' seconds';
+  return seconds === 1
+      ? seconds + ' second'
+      : seconds + ' seconds';
 
 }

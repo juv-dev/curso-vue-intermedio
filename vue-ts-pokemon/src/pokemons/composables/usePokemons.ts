@@ -1,4 +1,4 @@
-import { computed, watchEffect } from "vue";
+import { computed } from "vue";
 import { getPokemons } from "../helpers/get-pokemons";
 import { useQuery } from "@tanstack/vue-query";
 import { intialPokemons } from "../data/initial-pokemons";
@@ -11,12 +11,6 @@ export const usePokemons = () => {
 		initialData: intialPokemons,
 		retry: 0,
 	});
-
-	watchEffect(() => {
-		if (pokemons.value)
-			console.log('isError', isError.value);
-	});
-
 
 	return {
 

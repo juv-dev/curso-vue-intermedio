@@ -1,0 +1,71 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "ignoreExportsUsedInFile": true,
+  "eslint": false,
+  "workspaces": {
+    ".": {
+      "entry": [
+        "test/unit/**/*.test.ts",
+        "test/e2e/**/*.spec.ts",
+        "test/__mocks__/**/*.ts",
+        "scripts/*.js"
+      ],
+      "project": [
+        "test/**/*.ts",
+        "scripts/*.js",
+        "*.ts"
+      ]
+    },
+    "vue-ts-issues-app": {
+      "entry": [
+        "src/**/*.{ts,vue}"
+      ],
+      "project": [
+        "src/**/*.{ts,vue}"
+      ],
+      "ignoreDependencies": [
+        "@quasar/extras",
+        "@vavt/md-editor-extension",
+        "dotenv",
+        "autoprefixer",
+        "@types/marked",
+        "@typescript-eslint/eslint-plugin",
+        "@typescript-eslint/parser",
+        "eslint-config-prettier",
+        "eslint-plugin-vue"
+      ]
+    },
+    "vue-ts-pinia-intro": {
+      "entry": [
+        "src/**/*.{ts,vue}"
+      ],
+      "project": [
+        "src/**/*.{ts,vue}"
+      ],
+      "ignoreDependencies": [
+        "@rushstack/eslint-patch",
+        "@types/json-server",
+        "@vue/eslint-config-typescript",
+        "@vue/tsconfig",
+        "eslint-plugin-vue"
+      ]
+    },
+    "vue-ts-pokemon": {
+      "entry": [
+        "src/**/*.{ts,vue}"
+      ],
+      "project": [
+        "src/**/*.{ts,vue}"
+      ],
+      "ignoreDependencies": [
+        "@rushstack/eslint-patch",
+        "@tanstack/vue-query-devtools",
+        "@tsconfig/node18",
+        "@vue/eslint-config-prettier",
+        "@vue/eslint-config-typescript",
+        "@vue/tsconfig",
+        "eslint-plugin-vue"
+      ]
+    }
+  }
+}

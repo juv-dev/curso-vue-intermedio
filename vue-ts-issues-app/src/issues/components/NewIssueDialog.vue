@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue';
-import MdEditor from 'md-editor-v3';
+import { MdEditor } from 'md-editor-v3';
 import useIssueMutation from '../composables/useIssueMutation';
 
 import 'md-editor-v3/lib/style.css';

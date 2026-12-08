@@ -13,7 +13,6 @@ const addIssue =  async({ title, body = '', labels = [] }: Args ):Promise<Issue>
   const newIssueData ={ title, body, labels };
 
   const { data } = await githubApi.post<Issue>('/issues', newIssueData );
-  console.log({DataFromGithub: data})
   return data;
 
 }

@@ -1,0 +1,28 @@
+export const clientsData = [
+  {
+    id: 1,
+    isActive: true,
+    picture: 'https://example.com/1.png',
+    age: 29,
+    eyeColor: 'brown',
+    name: 'Ada Lovelace',
+    gender: 'female',
+    company: 'Analytical',
+    email: 'ada@example.com',
+    phone: '+1 555 0101',
+    address: '1 Engine Street',
+  },
+  {
+    id: 2,
+    isActive: false,
+    picture: 'https://example.com/2.png',
+    age: 41,
+    eyeColor: 'green',
+    name: 'Alan Turing',
+    gender: 'male',
+    company: 'Bombe',
+    email: 'alan@example.com',
+    phone: '+1 555 0102',
+    address: '2 Enigma Road',
+  },
+] as const;
