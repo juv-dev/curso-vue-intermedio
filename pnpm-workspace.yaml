@@ -1,12 +1,22 @@
 packages:
   - .
+  - vue-ts-issues-app
+  - vue-ts-pinia-intro
+  - vue-ts-pokemon
+
+allowBuilds:
+  esbuild: true
+  vue-demi: true
 
 overrides:
   brace-expansion: "5.0.6"
   minimatch: "9.0.9"
-  postcss: "8.5.15"
+  postcss: "8.5.33"
+  markdown-it: "14.3.3"
+  linkify-it: "5.0.2"
   js-cookie: "3.0.7"
   ws: "8.21.0"
+  vue: "3.5.46"
 
 minimumReleaseAge: 4320
 blockExoticSubdeps: true
