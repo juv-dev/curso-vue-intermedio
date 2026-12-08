@@ -1,5 +1,5 @@
 import type { InternalAxiosRequestConfig } from 'axios';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import clientsApi from '@/api/clients-api';
 import { Gender } from '@/clients/interfaces/client';
 
@@ -12,10 +12,19 @@ const echoHeaders = async (config: InternalAxiosRequestConfig) => ({
 });
 
 describe('clientsApi', () => {
-  it('should default to the local json-server with json headers', () => {
-    expect(clientsApi.defaults.baseURL).toBe('http://localhost:3001');
-    expect(clientsApi.defaults.headers['Content-Type']).toBe('application/json');
-    expect(clientsApi.defaults.headers['Accept']).toBe('application/json');
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.resetModules();
+  });
+
+  it('should default to the local json-server with json headers', async () => {
+    vi.stubEnv('VITE_API_URL', '');
+    vi.resetModules();
+    const { default: freshClientsApi } = await import('@/api/clients-api');
+
+    expect(freshClientsApi.defaults.baseURL).toBe('http://localhost:3001');
+    expect(freshClientsApi.defaults.headers['Content-Type']).toBe('application/json');
+    expect(freshClientsApi.defaults.headers['Accept']).toBe('application/json');
   });
 
   it('should send json headers on PATCH requests', async () => {
